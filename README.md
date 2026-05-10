@@ -1,2 +1,2 @@
 # Shelftection-IoT-project
-A BINUS IoT project
+An IoT project
